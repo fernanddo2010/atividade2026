@@ -1,40 +1,112 @@
-.banner-img{
-    width: 400px;
-    height: 300px;
-}
-body{
-  background-color: rgb(255, 255, 255);  
-  font-family: Arial, Helvetica, sans-serif;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding-top: 50px;
-  margin: 0;
-}
-footer{
-  padding:15px;
-  font-size: 18px;
-  color: rgb(0, 0, 0);
-}
-.banner-conteudo{ 
- justify-content: center;
-}
-.texto{
-    justify-content: center;
-}
-.imput{
- width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border-radius: 8px;
-    border: none;
-    outline: none;
-    font-size: 14px;
 
-}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #111, #1f1f1f);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+
+.banner-img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+}
+
+
+form {
+    background: #222;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+
+label {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+
+input:focus {
+    border: 2px solid #ffffff;
+}
+
+
+#texto {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+
+#botao {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+#botao:hover {
+    background: #ffffff;
+    transform: scale(1.05);
+}
+
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    form {
+        padding: 15px;
+    }
 }
